@@ -20,6 +20,8 @@ class Solution {
             }
             // or 
           //  maxi = Math.max(sum,maxi);
+
+          // main chize yeh hie hain ki sum ko wapas zero krna hain if the value is the neg or less then zero 
             if( sum< 0 ){
 
                 sum = 0 ;
